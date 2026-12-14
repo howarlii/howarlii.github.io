@@ -21,8 +21,8 @@ html[data-theme="dark"] {
 .page__content h2 {
   font-size: 1.4rem;
   line-height: 1.25;
-  padding: 0;
-  border: 0;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid var(--global-border-color);
 }
 
 .page__content h2 {
