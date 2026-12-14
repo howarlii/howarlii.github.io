@@ -50,7 +50,7 @@ function updateNav() {
     // Hide the dropdown btn if hidden list is empty
     if (breaks.length < 1) {
       $btn.addClass('hidden');
-      $btn.removeClass('close');
+      $btn.removeClass('close').attr('aria-expanded', 'false');
       $hlinks.addClass('hidden');
     }
   }
@@ -76,7 +76,13 @@ screen.orientation.addEventListener("change", function () {
 
 $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
+  $(this).toggleClass('close').attr('aria-expanded', !$hlinks.hasClass('hidden'));
+});
+
+// A section link scrolls the current page without reloading the menu.
+$hlinks.on('click', 'a', function () {
+  $hlinks.addClass('hidden');
+  $btn.removeClass('close').attr('aria-expanded', 'false');
 });
 
 updateNav();

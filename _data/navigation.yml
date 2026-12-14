@@ -1,4 +1,29 @@
-# Main navigation
+# Homepage sections, in reading order
+sections:
+  - title: "About Me"
+    url: /#main
+
+  # - title: "News"
+  #   url: /#news
+
+  - title: "Education"
+    url: /#education
+
+  - title: "Internships"
+    url: /#internships
+
+  # - title: "Projects"
+  #   url: /#projects
+
+  - title: "Publications"
+    url: /#publications
+
+  - title: "Competitions"
+    url: /#competitions
+
+  - title: "Honors"
+    url: /#honors
+
 main:
   - title: "All Research"
     url: /publications/

@@ -8,13 +8,12 @@
 
 | 修改什么 | 文件 |
 | --- | --- |
-| 首页栏目顺序、页面标题 | `_pages/about.md` |
-| 首页个人介绍、CV 下载链接 | `_pages/home/intro.html` |
+| 首页个人介绍、栏目顺序、页面标题 | `_pages/about.md` |
 | 首页论文及缩略图 | `_pages/home/research.html` |
-| 竞赛标识、奖牌和奖项 | `_pages/home/competitions.html` |
+| 算法竞赛奖牌和其他奖项 | `_pages/home/competitions.html` |
 | 教育经历 | `_pages/home/education.html` |
 | 荣誉与奖学金 | `_pages/home/honors.html` |
-| 工作经历 | `_pages/home/work.html` |
+| 实习经历和说明 | `_pages/home/work.html` |
 | 访客地图地址 | `_config.yml` 中的 `visitor_map` |
 | 页脚访客地图布局 | `_includes/visitor-map.html`、`_includes/footer.html` 和 `assets/css/custom.css` |
 | 照片、侧栏简介、邮箱和社交账号 | `_config.yml` 中的 `author` |
@@ -28,14 +27,18 @@
 
 完整论文列表已与首页论文对齐，包括顺序、标题、作者、会议信息及 Paper/Code 链接。更新论文时同步维护两处，避免内容或链接不一致。
 
-页面保留旧版 15px 基准字号、正文宽度、顶部菜单字体和圆角矩形头像；首页紫色线条位于标题下方。访客地图使用站主提供的 MapMyVisitors 官方图片嵌入码，显示在各页页脚右侧，桌面宽 160px、窄屏宽 140px。修改地图账号时，同时更新 `visitor_map` 下的图片地址和统计页地址。
+首页参考 [Jiaqi Wang 的主页](https://kokolerk.github.io/) 和[对应源码](https://github.com/kokolerk/kokolerk.github.io)，保留原来的圆角方形头像和侧栏。首页导航按正文顺序跳转到各栏目，完整论文列表从 Publications 旁的 All Research 进入。
+
+News 和 Projects 暂时隐藏。需要显示时，移除 `_pages/about.md` 中相应的 Liquid 注释并填写内容，再取消 `_data/navigation.yml` 里对应导航项的注释。两段实习说明预留在 `_pages/home/work.html` 的空段落注释内。
+
+访客地图使用站主提供的 MapMyVisitors 官方图片嵌入码，显示在各页页脚右侧，桌面宽 160px、窄屏宽 140px。修改地图账号时，同时更新 `visitor_map` 下的图片地址和统计页地址。
 
 图片放在 `images/`，PDF 等附件放在 `files/`。保留已公开的附件路径，避免旧链接失效。
 
 ## 源码结构
 
 - `_pages/`：页面入口和固定网址。
-- `_pages/home/`：首页的六个内容栏目，由 `about.md` 使用 `include_relative` 引入，不单独发布为页面。
+- `_pages/home/`：首页的五个内容片段，由 `about.md` 使用 `include_relative` 引入，不单独发布为页面。
 - `assets/css/pages/`：个人页面的布局和组件样式，通过 CSS 变量适配明暗模式。
 - `_layouts/`、`_includes/`、`_sass/`：新版 AcademicPages 的布局、组件和主题样式；日常内容更新通常不需要修改。
 - `assets/js/`、`assets/webfonts/`、`assets/fonts/`：新版主题脚本和图标字体。

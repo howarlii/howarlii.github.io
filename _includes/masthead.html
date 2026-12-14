@@ -3,12 +3,17 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
+        <button aria-label="More navigation links" aria-expanded="false"><span class="navicon"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
             <a href="{{ base_path }}/">{{ site.name | default: site.title }}</a>
           </li>
-          {% for link in site.data.navigation.main %}
+          {% assign navigation = site.data.navigation.main %}
+          {% if page.url == '/' %}
+            {% assign navigation = navigation | where_exp: "link", "link.url != '/publications/'" %}
+            {% assign navigation = site.data.navigation.sections | concat: navigation %}
+          {% endif %}
+          {% for link in navigation %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}

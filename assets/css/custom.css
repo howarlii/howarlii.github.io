@@ -69,12 +69,6 @@ html[data-theme="dark"] {
   --site-button-hover-border: #8c7b9c;
 }
 
-/* Medal cards retain their original gold/silver/bronze backgrounds in both modes. */
-.medal-card {
-  --site-body-text: #333;
-  --site-muted-text: #555;
-}
-
 /* Preserve the site's original proportions while using the new theme. */
 html {
   font-size: 15px;

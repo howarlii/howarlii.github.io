@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "👋 About Me"
+title: "About Me"
 author_profile: true
 redirect_from:
   - /about/
@@ -9,21 +9,28 @@ stylesheets:
   - /assets/css/pages/about.css
 ---
 
-<div class="intro-container">
-  <p>Hi! My name is <strong>Hui Li (李珲)</strong>. I am currently a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong (CUHK), supervised by <a href="https://www.cse.cuhk.edu.hk/~jcheng">Prof. James Cheng</a>.</p>
+Hi! My name is **Hui Li (李珲)**. I am a Ph.D. student in the [Department of Computer Science and Engineering](https://www.cse.cuhk.edu.hk/) at [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/), supervised by [Prof. James Cheng](https://www.cse.cuhk.edu.hk/~jcheng).
 
-   <p>My current research interests include Vector Database and LLM Infrastructure.</p>
+My research interests include **vector databases** and **LLM infrastructure**.
 
-  <p><strong>Welcome to collaborate!</strong> If you're interested in research collaboration on Vector Quantization, KV Cache system or other related topics, please feel free to contact me.</p>
-</div>
+I welcome collaborations on vector quantization, KV cache systems, and related topics. Feel free to [contact me](mailto:{{ site.author.email }}).
 
+{% comment %}
+## 🔥 News
+{: #news }
+{% endcomment %}
+
+{% include_relative home/education.html %}
+
+{% include_relative home/work.html %}
+
+{% comment %}
+## 🚀 Projects
+{: #projects }
+{% endcomment %}
 
 {% include_relative home/research.html %}
 
 {% include_relative home/competitions.html %}
 
-{% include_relative home/education.html %}
-
 {% include_relative home/honors.html %}
-
-{% include_relative home/work.html %}
