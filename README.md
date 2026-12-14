@@ -19,17 +19,16 @@
 | 照片、侧栏简介、邮箱和社交账号 | `_config.yml` 中的 `author` |
 | 顶部导航 | `_data/navigation.yml` |
 | 完整论文列表 | `_pages/publications.md` |
-| 助教课程列表 | `_pages/teaching.md` |
-| CV 页面 | `_pages/cv.md` |
+| CV 页面及下载文件 | `_pages/cv.md` 中的 `cv_pdf`，顶部和侧栏的 CV 均指向 `/cv/` |
 | 首页/论文页/CV 页样式 | `assets/css/pages/about.css`、`publications.css`、`cv.css` |
 | 页面通用颜色与暗色适配 | `assets/css/custom.css` |
 | AcademicPages 配色方案 | `_config.yml` 中的 `site_theme` |
 
 完整论文列表已与首页论文对齐，包括顺序、标题、作者、会议信息及 Paper/Code 链接。更新论文时同步维护两处，避免内容或链接不一致。
 
-首页参考 [Jiaqi Wang 的主页](https://kokolerk.github.io/) 和[对应源码](https://github.com/kokolerk/kokolerk.github.io)，保留原来的圆角方形头像和侧栏。首页导航按正文顺序跳转到各栏目，完整论文列表从 Publications 旁的 All Research 进入。
+首页参考 [Jiaqi Wang 的主页](https://kokolerk.github.io/) 和[对应源码](https://github.com/kokolerk/kokolerk.github.io)，保留原来的圆角方形头像和侧栏。全站顶部导航按首页正文顺序跳转到各栏目。All Research 和 CV 分别打开完整论文列表和简历页。
 
-News 和 Projects 暂时隐藏。需要显示时，移除 `_pages/about.md` 中相应的 Liquid 注释并填写内容，再取消 `_data/navigation.yml` 里对应导航项的注释。两段实习说明预留在 `_pages/home/work.html` 的空段落注释内。
+News 和 Projects 暂时隐藏。需要显示时，移除 `_pages/about.md` 中相应的 Liquid 注释并填写内容，再取消 `_data/navigation.yml` 里对应导航项的注释。实习说明在 `_pages/home/work.html` 的 `internship-details` 中，JQ Investments 的说明仍保留为空白注释。
 
 访客地图使用站主提供的 MapMyVisitors 官方图片嵌入码，显示在各页页脚右侧，桌面宽 160px、窄屏宽 140px。修改地图账号时，同时更新 `visitor_map` 下的图片地址和统计页地址。
 
@@ -44,7 +43,7 @@ News 和 Projects 暂时隐藏。需要显示时，移除 `_pages/about.md` 中�
 - `assets/js/`、`assets/webfonts/`、`assets/fonts/`：新版主题脚本和图标字体。
 - `scripts/`：构建后的基础检查；不发布到网站。
 
-已清理模板示例论文、博客、课程、演讲、占位作者和评论，以及未使用的演讲地图、生成器、演示页面和旧素材。公开页面保留主页、论文、Teaching、CV、Sitemap 和 404；Sitemap 只列出实际导航页面。清理范围见 [`docs/academicpages-upgrade.md`](docs/academicpages-upgrade.md)。新版主题组件及 `LICENSE` 中的原版权与 MIT 许可保留。
+已清理模板示例论文、博客、课程、演讲、占位作者和评论，以及未使用的演讲地图、生成器、演示页面和旧素材。公开页面保留主页、论文、CV、Sitemap 和 404。Sitemap 只列出独立页面。清理范围见 [`docs/academicpages-upgrade.md`](docs/academicpages-upgrade.md)。新版主题组件及 `LICENSE` 中的原版权与 MIT 许可保留。
 
 ## 本地预览
 

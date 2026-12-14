@@ -6,7 +6,7 @@ require "uri"
 
 root = Pathname.new(ARGV.fetch(0, "_site")).expand_path
 errors = []
-required_pages = %w[index.html publications/index.html teaching/index.html cv/index.html sitemap/index.html 404.html]
+required_pages = %w[index.html publications/index.html cv/index.html sitemap/index.html 404.html]
 pages = root.glob("**/*.html").map { |file| file.relative_path_from(root).to_s }
 local_hosts = %w[howarlii.github.io localhost 127.0.0.1]
 

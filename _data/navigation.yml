@@ -1,8 +1,5 @@
 # Homepage sections, in reading order
 sections:
-  - title: "About Me"
-    url: /#main
-
   # - title: "News"
   #   url: /#news
 
@@ -27,9 +24,6 @@ sections:
 main:
   - title: "All Research"
     url: /publications/
-
-  - title: "Teaching"
-    url: /teaching/
 
   - title: "CV"
     url: /cv/

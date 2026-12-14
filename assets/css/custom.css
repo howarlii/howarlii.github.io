@@ -105,6 +105,13 @@ h1 {
   white-space: nowrap;
 }
 
+/* Keep the section links and CV on one row in the narrower desktop layout. */
+@media (min-width: 925px) and (max-width: 1279px) {
+  .greedy-nav .visible-links a {
+    margin-inline: 0.7rem;
+  }
+}
+
 .masthead__menu-item.selected a,
 .masthead__menu-item.selected a:hover {
   color: var(--global-masthead-link-color);

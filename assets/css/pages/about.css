@@ -90,6 +90,7 @@ html[data-theme="dark"] {
 
 .internship {
   grid-template-columns: 11em 32px minmax(0, 1fr);
+  row-gap: 0;
   padding: 4px 0 14px;
 }
 
@@ -109,7 +110,15 @@ html[data-theme="dark"] {
   gap: 0 0.65em;
 }
 
-.internship p {
+.internship-details {
+  grid-column: -2 / -1;
+}
+
+.internship-details p {
+  margin: 0;
+}
+
+.internship-details p + p {
   margin: 0.25em 0 0;
 }
 
@@ -166,6 +175,14 @@ html[data-theme="dark"] {
 .medals dt {
   font-weight: bold;
 }
+
+.medals .gold   { color: #966900; }
+.medals .silver { color: #687585; }
+.medals .bronze { color: #a45422; }
+
+html[data-theme="dark"] .medals .gold   { color: #ffda61; }
+html[data-theme="dark"] .medals .silver { color: #d7dee8; }
+html[data-theme="dark"] .medals .bronze { color: #ffb580; }
 
 @media (max-width: 640px) {
   .internship {

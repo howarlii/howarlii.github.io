@@ -2,6 +2,7 @@
 layout: single
 title: "Curriculum Vitae"
 permalink: /cv/
+cv_pdf: /files/HuiLi_cv_261214.pdf
 author_profile: true
 redirect_from:
   - /resume
@@ -11,10 +12,10 @@ stylesheets:
 
 <div class="cv-container">
   <div class="cv-download">
-    <p><a href="{{ '/files/HuiLi_cv_261023.pdf' | relative_url }}">Download my CV (PDF)</a></p>
+    <p><a href="{{ page.cv_pdf | relative_url }}">Download my CV (PDF)</a></p>
   </div>
 
   <div class="pdf-container">
-    <iframe src="{{ '/files/HuiLi_cv_261023.pdf' | relative_url }}" title="Hui Li's curriculum vitae" width="100%" height="800" loading="lazy"></iframe>
+    <iframe src="{{ page.cv_pdf | relative_url }}" title="Hui Li's curriculum vitae" width="100%" height="800" loading="lazy"></iframe>
   </div>
 </div>
