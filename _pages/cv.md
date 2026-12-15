@@ -2,7 +2,7 @@
 layout: single
 title: "Curriculum Vitae"
 permalink: /cv/
-cv_pdf: /files/HuiLi_cv_261214.pdf
+cv_pdf: /files/HuiLi_cv_261215.pdf
 author_profile: true
 redirect_from:
   - /resume
